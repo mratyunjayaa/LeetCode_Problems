@@ -1,5 +1,7 @@
 class Solution {
 public:
+// is problem ko hmne simple hash map or sorting se kiya hai or iski time compext
+// O(N logM) hogi or aauxilary space use kiya uskii O(n)
     vector<int> topKFrequent(vector<int>& nums, int k) {
         unordered_map<int,int>mp;
         for(auto it : nums) mp[it]++;
